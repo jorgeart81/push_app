@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399036526183",
+    "project_id": "flutter-projects-f3de0",
+    "storage_bucket": "flutter-projects-f3de0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399036526183:android:ab3763d40e6878e78b6ec2",
+        "android_client_info": {
+          "package_name": "com.jorgeart.push_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8q5IDGGa0Sju1Hn5oEJnM2MerJ78c_U8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
