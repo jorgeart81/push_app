@@ -1,8 +1,11 @@
 part of 'notifications_bloc.dart';
 
-sealed class NotificationsEvent extends Equatable {
-  const NotificationsEvent();
+sealed class NotificationsEvent {
+  final AuthorizationStatus status;
 
-  @override
-  List<Object> get props => [];
+  const NotificationsEvent(this.status);
+}
+
+class NotificationStatusChange extends NotificationsEvent {
+  NotificationStatusChange(super.status);
 }
